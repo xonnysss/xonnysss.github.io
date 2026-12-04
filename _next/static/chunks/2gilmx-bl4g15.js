@@ -1,5 +1,5 @@
 (globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,95704,e=>{"use strict";var t=e.i(43476),r=e.i(71645);e.s(["ViewModeToggle",0,function(){let[e,n]=(0,r.useState)(!1);return(0,t.jsx)("button",{type:"button",onClick:function(){let t=document.querySelector('meta[name="viewport"]');if(!t)return;let r=!e;t.setAttribute("content",r?"width=device-width, initial-scale=1":"width=1280"),n(r)},"aria-label":"Usar vista móvil","aria-pressed":e,className:`
-        fixed bottom-4 right-4 z-50
+        view-mode-toggle fixed bottom-4 right-4 z-50
         origin-bottom-right
         rounded-xl border border-[#40d9c0]
         bg-black/95 px-5 py-3
